@@ -54,3 +54,5 @@ beauty-of-rural-astronomy/
     ├── Observation_Notes/
     ├── Photographs/
     └── Diagrams/
+The complete research manuscript is available in
+`The Beauty of Rural Astronomy_Amit.pdf`.
